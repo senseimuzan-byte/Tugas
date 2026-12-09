@@ -1,0 +1,85 @@
+/* navbar */
+.value {
+    position: fixed;
+    width: 100%;
+}
+
+.value nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+    background-color: tomato;
+    color: black;
+    border: 1px solid black;
+    padding-left: 0.6rem;
+    max-height: 50px;
+    padding-right: 0.6rem;
+}
+
+.value nav .left {
+    display: Flex;
+    align-items: center;
+}
+
+.value nav .left .icon-shoope {
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+.value nav .left p {
+    margin: 0.6rem;
+    font-size: 1.3rem;
+    text-decoration: underline;
+}
+
+.value nav .right {
+    display: flex;
+    align-items: center;
+}
+
+.value nav .right a i {
+    font-size: 2rem;
+}
+
+/* navbar */
+
+
+/* footer */
+.value-footer {
+    background-color: tomato;
+}
+
+.value-footer .footer {
+    display: flex;
+    flex-direction: column;
+    padding: 1.2rem;
+}
+
+.value-footer .footer .up {
+    display: flex;
+    align-items: center;
+}
+
+.value-footer .footer .down {
+    display: flex;
+    flex-direction: row;
+
+}
+
+.value-footer .footer .down div {
+    margin: 0.5rem;
+}
+
+/* footer */
+.show {
+    position: fixed;
+    transform: translateY();
+    transition: all 500ms ease-in-out;
+}
+
+.hidden {
+    position: fixed;
+    transform: translateY(-50px);
+    transition: all 1500ms ease-in-out;
+}
