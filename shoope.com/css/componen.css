@@ -75,11 +75,12 @@
 .show {
     position: fixed;
     transform: translateY();
-    transition: all 500ms ease-in-out;
+    transition: all 20ms ease-in-out;
 }
 
 .hidden {
     position: fixed;
     transform: translateY(-50px);
     transition: all 1500ms ease-in-out;
+  height
 }
