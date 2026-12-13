@@ -25,6 +25,7 @@
 .value nav .left .icon-shoope {
     font-size: 2rem;
     cursor: pointer;
+
 }
 
 .value nav .left p {
@@ -81,5 +82,5 @@
 .hidden {
     position: fixed;
     transform: translateY(-50px);
-    transition: all 1500ms ease-in-out;
+    transition: all 600ms ease-out;
 }
