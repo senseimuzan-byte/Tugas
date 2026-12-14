@@ -76,7 +76,7 @@
 .show {
     position: fixed;
     transform: translateY();
-    transition: all 20ms ease-in-out;
+    transition: all 200ms ease-in-out;
 }
 
 .hidden {
